@@ -10,6 +10,6 @@ Authors@R: person(
     email = "mashabelalungisa6@gmail.com",
     role = c("aut", "cre", "cph")
     )
-License: MIT + file LICENSE
+License: MIT 
 Encoding: UTF-8
 Video:https://youtu.be/W6ql2sFEJ5Q
